@@ -1,1 +1,1 @@
-# statle-daily-sports-trivia
+[Play STATLE Daily Sports Trivia](https://statle-dailysportstrivia.netlify.app/)
